@@ -44,7 +44,7 @@ paths - this is awesome for creating animated shapes or transitions.
 
 <center>
 
-![Path Interpolation](https://github.com/mono/SkiaSharp.Extended/tree/master/images/PathInterpolation.gif)
+![Path Interpolation](https://github.com/mono/SkiaSharp.Extended/blob/master/images/PathInterpolation.gif)
 
 </center>
 
