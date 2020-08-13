@@ -8,7 +8,7 @@ from FontAwesome (or some other icon font) mixed in with other characters:
 
 <center>
 
-![FontAwesome](/images/FontAwesome.png)
+![FontAwesome](images/FontAwesome.png)
 
 </center>
 
