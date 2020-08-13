@@ -8,7 +8,7 @@ from FontAwesome (or some other icon font) mixed in with other characters:
 
 <center>
 
-![FontAwesome](images/FontAwesome.png)
+![FontAwesome](https://github.com/mono/SkiaSharp.Extended/raw/master/images/FontAwesome.png)
 
 </center>
 
