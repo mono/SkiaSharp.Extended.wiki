@@ -15,7 +15,7 @@ The main property of a confetti view is the `Systems` property:
 
 | Property | Type | Description |
 | :------- | :--- | :---------- |
-| **Systems** | `SKConfettiSystemCollection` | The collection of systems in the view. |
+| **Systems** | `SKConfettiSystemCollection` | The collection of [systems](#system) in the view. |
 | **IsRunning** | `bool` | Controls whether the all systems are running or not. |
 | **IsComplete** | `bool` | A value that indicates whether all systems are complete. |
 
