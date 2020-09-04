@@ -35,7 +35,7 @@ In addition to the properties on the view and all the systems, there is the over
 
 ## System
 
-Every confetti view consists up one or more systems (`SKConfettiSystem`). Each system is a container for an emitter (`SKConfettiEmitter`) along with many properties on how the system runs.
+Every confetti view consists up one or more systems (`SKConfettiSystem`). Each system is a container for an [emitter](#emitter) (`SKConfettiEmitter`) along with many properties on how the system runs.
 
 | Property | Type | Description |
 | :------- | :--- | :---------- |
@@ -43,8 +43,8 @@ Every confetti view consists up one or more systems (`SKConfettiSystem`). Each s
 | **EmitterBounds** | `SKConfettiEmitterBounds` | The emitter bounds controls where in the view the particles appear. This can be from a side (left, right, top, bottom), a point or a rectangular region. |
 | **Gravity** | `Point` | The gravity is a acceleration vector that indicates the direction and strength of the gravity in the system. |
 | **Colors** | `SKConfettiColorCollection` | A collection of `Color` instances that determine the available colors for the confetti. |
-| **Physics** | `SKConfettiPhysicsCollection` | A collection of `SKConfettiPhysics` instances that determine the "base" mass and size of each confetti particle. |
-| **Shapes** | `SKConfettiShapeCollection` | A collection of `SKConfettiShape` instances that determine what each confetti particle looks like. |
+| **Physics** | `SKConfettiPhysicsCollection` | A collection of [`SKConfettiPhysics`](#physics) instances that determine the "base" mass and size of each confetti particle. |
+| **Shapes** | `SKConfettiShapeCollection` | A collection of [`SKConfettiShape`](#shape) instances that determine what each confetti particle looks like. |
 | **StartAngle** | `double` | The angle (in degrees) to form the start of the emission region. |
 | **EndAngle** | `double` | The angle (in degrees) to form the end of the emission region. |
 | **MinimumInitialVelocity** | `double` | The minimum initial velocity of the confetti particles. |
