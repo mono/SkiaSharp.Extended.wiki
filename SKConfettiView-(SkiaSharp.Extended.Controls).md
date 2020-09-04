@@ -12,6 +12,10 @@
 
 The confetti view is a container for one or more systems of particles.
 
+| Top + Stream | Center + Burst | Sides + Multiple |
+| :-: | :----: | :---: |
+| ![](https://raw.githubusercontent.com/mono/SkiaSharp.Extended/images/images/controls/skconfettiview/top-stream.gif) | ![](https://raw.githubusercontent.com/mono/SkiaSharp.Extended/images/images/controls/skconfettiview/center-burst.gif) | ![](https://raw.githubusercontent.com/mono/SkiaSharp.Extended/images/images/controls/skconfettiview/sides-spray.gif) |
+
 ### Properties
 
 The main property of a confetti view is the `Systems` property:
