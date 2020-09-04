@@ -1,6 +1,11 @@
+Helpers
+
  - [SkiaSharp.Extended](https://github.com/mono/SkiaSharp.Extended/wiki/SkiaSharp.Extended)
     - [SKGeometry](https://github.com/mono/SkiaSharp.Extended/wiki/SKGeometry-(SkiaSharp.Extended))
     - [SKPathInterpolation](https://github.com/mono/SkiaSharp.Extended/wiki/SKPathInterpolation-(SkiaSharp.Extended))
+
+Controls
+
  - [SkiaSharp.Extended.Controls](https://github.com/mono/SkiaSharp.Extended/wiki/SkiaSharp.Extended.Controls)
     - [SKConfettiView](https://github.com/mono/SkiaSharp.Extended/wiki/SKConfettiView-(SkiaSharp.Extended.Controls))
 
