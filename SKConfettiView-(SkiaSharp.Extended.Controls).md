@@ -30,4 +30,22 @@ In addition to those, there is also a way to have custom paths as a shape:
 | **Paths**         | `SKConfettiPathShape`            | This is a generic shape that supports any `SKPath` instance |
 | **Custom**        | `SKConfettiShape`                | This is the base type for shapes. <br/><br/> By deriving and overriding the `OnDraw` method. |
 
+When making a custom shape, the instance is re-used, so all state needs to be set before drawing. The provided `SKPaint` instance is reset, so any properties set needs to be re-set.
 
+```csharp
+public class ConfettiStar : SKConfettiShape
+{
+	private readonly int points;
+
+	public ConfettiStar(int points)
+	{
+		this.points = points;
+	}
+
+	protected override void OnDraw(SKCanvas canvas, SKPaint paint, float size)
+	{
+		using var star = SKGeometry.CreateRegularStarPath(size, size / 2, points);
+		canvas.DrawPath(star, paint);
+	}
+}
+```
