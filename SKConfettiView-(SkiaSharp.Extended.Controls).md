@@ -1,6 +1,7 @@
 **Contents**
 
  - [SKConfettiView](#skconfettiview)
+    - [Properties](#properties)
     - [Parts](#parts)
  - [System](#system)
  - [Emitter](#emitter)
@@ -10,6 +11,8 @@
 ## SKConfettiView
 
 The confetti view is a container for one or more systems of particles.
+
+### Properties
 
 The main property of a confetti view is the `Systems` property:
 
