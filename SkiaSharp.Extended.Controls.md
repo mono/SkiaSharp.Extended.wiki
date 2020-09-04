@@ -9,4 +9,4 @@ The confetti view is a container for one or more systems of confetti particles.
 
 [See more...](https://github.com/mono/SkiaSharp.Extended/wiki/SKConfettiView-(SkiaSharp.Extended.Controls))
 
-![](https://raw.githubusercontent.com/mono/SkiaSharp.Extended/images/images/controls/skconfettiview/top-stream.gif)
+![](https://raw.githubusercontent.com/mono/SkiaSharp.Extended/images/main/controls/skconfettiview/top-stream.gif)
