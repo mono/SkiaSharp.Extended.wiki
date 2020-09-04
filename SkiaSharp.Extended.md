@@ -9,10 +9,14 @@
 
 ## SKGeometry
 
-**SKGeometry** provides several helper methods that can be used to create common geometric shapes. [See more...](https://github.com/mono/SkiaSharp.Extended/wiki/SKGeometry-(SkiaSharp.Extended))
+**SKGeometry** provides several helper methods that can be used to create common geometric shapes. 
+
+[See more...](https://github.com/mono/SkiaSharp.Extended/wiki/SKGeometry-(SkiaSharp.Extended))
 
 ## SKPathInterpolation
 
-SKPathInterpolation can be used to create interpolated paths. This is awesome when creating animated shapes or transitions between two paths. [See more...](https://github.com/mono/SkiaSharp.Extended/wiki/SKPathInterpolation-(SkiaSharp.Extended))
+SKPathInterpolation can be used to create interpolated paths. This is awesome when creating animated shapes or transitions between two paths. 
+
+[See more...](https://github.com/mono/SkiaSharp.Extended/wiki/SKPathInterpolation-(SkiaSharp.Extended))
 
 ![Path Interpolation](https://github.com/mono/SkiaSharp.Extended/blob/main/images/PathInterpolation.gif)
