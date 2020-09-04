@@ -39,7 +39,7 @@ Every confetti view consists up one or more systems (`SKConfettiSystem`). Each s
 
 | Property | Type | Description |
 | :------- | :--- | :---------- |
-| **Emitter** | `SKConfettiEmitter` | An emitter controls how the confetti particles are generated and at what rate for how long. |
+| **Emitter** | `SKConfettiEmitter` | An [emitter](#emitter) controls how the confetti particles are generated and at what rate for how long. |
 | **EmitterBounds** | `SKConfettiEmitterBounds` | The emitter bounds controls where in the view the particles appear. This can be from a side (left, right, top, bottom), a point or a rectangular region. |
 | **Gravity** | `Point` | The gravity is a acceleration vector that indicates the direction and strength of the gravity in the system. |
 | **Colors** | `SKConfettiColorCollection` | A collection of `Color` instances that determine the available colors for the confetti. |
