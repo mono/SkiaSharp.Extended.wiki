@@ -1,3 +1,9 @@
+# Deprecated
+
+Use https://github.com/toptensoftware/RichTextKit instead.
+
+---
+
 [![SkiaSharp.Extended.Iconify](https://img.shields.io/nuget/vpre/SkiaSharp.Extended.Iconify.svg?maxAge=2592000)](https://www.nuget.org/packages/SkiaSharp.Extended.Iconify)  [![NuGet](https://img.shields.io/nuget/dt/SkiaSharp.Extended.Iconify.svg)](https://www.nuget.org/packages/SkiaSharp.Extended.Iconify)
 
 A simple way to draw a string that contains icons inline with normal 
@@ -8,7 +14,7 @@ from FontAwesome (or some other icon font) mixed in with other characters:
 
 <center>
 
-![FontAwesome](https://github.com/mono/SkiaSharp.Extended/raw/master/images/FontAwesome.png)
+![FontAwesome](https://github.com/mono/SkiaSharp.Extended/raw/main/images/FontAwesome.png)
 
 </center>
 
