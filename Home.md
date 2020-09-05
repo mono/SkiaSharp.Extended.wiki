@@ -3,6 +3,8 @@ useful to some apps. There are several repositories that may have
 interesting projects:
 
  - [SkiaSharp.Extended](https://github.com/mono/SkiaSharp.Extended/wiki/SkiaSharp.Extended) _(additional APIs)_
+    - [SKBlurHash](https://github.com/mono/SkiaSharp.Extended/wiki/SKBlurHash-(SkiaSharp.Extended))  
+      `SKBlurHash` is a compact representation of a placeholder for an image. 
     - [SKGeometry](https://github.com/mono/SkiaSharp.Extended/wiki/SKGeometry-(SkiaSharp.Extended))  
       `SKGeometry` provides several helper methods that can be used to create common geometric shapes.
     - [SKPathInterpolation](https://github.com/mono/SkiaSharp.Extended/wiki/SKPathInterpolation-(SkiaSharp.Extended))  
