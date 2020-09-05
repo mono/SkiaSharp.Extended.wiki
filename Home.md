@@ -3,11 +3,14 @@ useful to some apps. There are several repositories that may have
 interesting projects:
 
  - [SkiaSharp.Extended](https://github.com/mono/SkiaSharp.Extended/wiki/SkiaSharp.Extended) _(additional APIs)_
-    - [SKGeometry](https://github.com/mono/SkiaSharp.Extended/wiki/SKGeometry-(SkiaSharp.Extended))
-    - [SKPathInterpolation](https://github.com/mono/SkiaSharp.Extended/wiki/SKPathInterpolation-(SkiaSharp.Extended))
+    - [SKGeometry](https://github.com/mono/SkiaSharp.Extended/wiki/SKGeometry-(SkiaSharp.Extended))  
+      `SKGeometry` provides several helper methods that can be used to create common geometric shapes.
+    - [SKPathInterpolation](https://github.com/mono/SkiaSharp.Extended/wiki/SKPathInterpolation-(SkiaSharp.Extended))  
+      `SKPathInterpolation` can be used to create interpolated paths. This is awesome when creating animated shapes or transitions between two paths.
 
  - [SkiaSharp.Extended.Controls](https://github.com/mono/SkiaSharp.Extended/wiki/SkiaSharp.Extended.Controls) _(additional Xamarin.Forms controls)_
-    - [SKConfettiView](https://github.com/mono/SkiaSharp.Extended/wiki/SKConfettiView-(SkiaSharp.Extended.Controls))
+    - [SKConfettiView](https://github.com/mono/SkiaSharp.Extended/wiki/SKConfettiView-(SkiaSharp.Extended.Controls))  
+      The confetti view is a container for one or more systems of particles.
 
 **Deprecated / Unmaintained Libraries**
 
