@@ -4,8 +4,15 @@
 
 **Contents**
 
+ - [SKBlurHash](#skblurhash)
  - [SKGeometry](#skgeometry)
  - [SKPathInterpolation](#skpathinterpolation)
+
+## SKBlurHash
+
+**SKBlurHash** is a compact representation of a placeholder for an image. 
+
+[See more...](https://github.com/mono/SkiaSharp.Extended/wiki/SKBlurHash-(SkiaSharp.Extended))
 
 ## SKGeometry
 
