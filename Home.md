@@ -11,7 +11,7 @@ interesting projects:
       `SKPathInterpolation` can be used to create interpolated paths. This is awesome when creating animated shapes or transitions between two paths.
 
  - [SkiaSharp.Extended.UI](https://github.com/mono/SkiaSharp.Extended/wiki/SkiaSharp.Extended.UI) _(additional Xamarin.Forms UI components & controls)_
-    - [SKConfettiView](https://github.com/mono/SkiaSharp.Extended/wiki/SKConfettiView-(SkiaSharp.Extended.Controls))  
+    - [SKConfettiView](https://github.com/mono/SkiaSharp.Extended/wiki/SKConfettiView-(SkiaSharp.Extended.UI))  
       The confetti view is a container for one or more systems of particles.
 
 **Deprecated / Unmaintained Libraries**
