@@ -3,6 +3,13 @@
 **SkiaSharp.Extended.Controls** is a collection some great Xamarin.Forms controls
 that may be useful to some apps.
 
+## SKImageSourceExtensions
+
+Some useful extensions for the abstract `ImageSource` type.
+
+[See more...](https://github.com/mono/SkiaSharp.Extended/wiki/SKImageSourceExtensions-(SkiaSharp.Extended.UI))
+
+
 ## SKConfettiView
 
 The confetti view is a container for one or more systems of confetti particles.
