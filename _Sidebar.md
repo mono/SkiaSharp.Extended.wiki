@@ -8,6 +8,7 @@ Helpers
 UI/Controls
 
  - [SkiaSharp.Extended.UI](https://github.com/mono/SkiaSharp.Extended/wiki/SkiaSharp.Extended.UI)
+    - [SKImageSourceExtensions](https://github.com/mono/SkiaSharp.Extended/wiki/SKImageSourceExtensions-(SkiaSharp.Extended.UI))
     - [SKConfettiView](https://github.com/mono/SkiaSharp.Extended/wiki/SKConfettiView-(SkiaSharp.Extended.UI))
 
 Deprecated
