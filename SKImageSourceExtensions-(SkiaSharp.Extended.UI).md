@@ -1,10 +1,7 @@
 **Contents**
 
- - [SKImageSourceExtensions](#skimagesourceextensions)
-    - [Methods](#methods)
+ - [Methods](#methods)
 
-
-## SKImageSourceExtensions
 
 Some useful extensions for the abstract `ImageSource` type for when working with Xamarin.Forms images and SkiaSharp paintings.
 
